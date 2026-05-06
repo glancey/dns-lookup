@@ -1,0 +1,16 @@
+[package]
+name = "dns-lookup-mcp-server"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio = { version = "1.52.2", features = ["full"] }
+rmcp = { version = "1.6.0", features = ["server", "transport-io"] }
+serde = { version = "1", features = ["derive"] }
+reqwest = "0.13.3"
+anyhow = "1.0"
+schemars = "1.0"
+
+[dev-dependencies]
+rmcp = { version = "1.6.0", features = ["server", "client", "transport-io"] }
+serde_json = "1"
